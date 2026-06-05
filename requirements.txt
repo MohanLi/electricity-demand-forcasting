@@ -1,0 +1,14 @@
+# Day-ahead electricity demand forecasting using EIA Open Data.
+# Python 3.10+. Notebooks were developed on Google Colab.
+
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+xgboost>=2.0
+lightgbm>=4.0
+statsmodels>=0.14          # SARIMAX benchmark
+matplotlib>=3.7
+seaborn>=0.12
+requests>=2.31
+pyarrow>=14.0              # read/write the EIA parquet files
+python-dotenv>=1.0        # load EIA_API_KEY from .env
